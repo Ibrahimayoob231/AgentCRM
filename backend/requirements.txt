@@ -1,0 +1,10 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0.30
+psycopg[binary]>=3.1        # PostgreSQL driver (only used when DATABASE_URL points at Postgres)
+pydantic[email]>=2.7
+python-dotenv>=1.0
+argon2-cffi>=23.1           # password hashing
+PyJWT>=2.8                  # session tokens
+anthropic>=0.40             # optional: only used when ANTHROPIC_API_KEY is set
+alembic>=1.13             # database migrations
